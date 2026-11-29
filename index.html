@@ -206,7 +206,7 @@ function todayISO(){const d=new Date(),p=n=>String(n).padStart(2,'0');return d.g
 
 const TIP_SPAM='<p class="mt-s">之後若沒收到通知信，可以看看垃圾郵件匣（寄件者 <span class="addr">commainnov@gmail.com</span>），按「不是垃圾郵件」並加入聯絡人。</p>';
 const TIPS={
-  cash:'<p><b>請盡快到分校櫃檯完成繳費喔！</b>繳費後訂單才算成立。</p><p>到分校櫃檯<b>繳費完成後</b>，我們會再寄送「訂單完成通知」到您的信箱。</p><p>如果沒收到信也不用擔心喔！<b>老師們只要收到款項，都會在系統中做紀錄。</b></p>'+TIP_SPAM,
+  cash:'<p>到分校櫃檯<b>繳費完成後</b>，我們會再寄送「訂單完成通知」到您的信箱。</p><p>如果沒收到信也不用擔心喔！<b>老師們只要收到款項，都會在系統中做紀錄。</b></p>'+TIP_SPAM,
   tfdone:'<div class="mt-h">💌 沒收到信也不用擔心！</div><p>您的匯款資料<b>已經成功送出並記錄</b>囉！</p><p>我們確認入帳後，會寄送「訂單完成通知」到您的信箱。</p><p>如果沒收到信也不用擔心，<b>只要看到這個頁面，資料都已經記錄下來</b>。</p>'+TIP_SPAM
 };
 function setTip(k){const el=$id('mailTip');el.hidden=!k;if(k)el.innerHTML=TIPS[k]}
