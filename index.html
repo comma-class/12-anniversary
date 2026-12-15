@@ -120,7 +120,7 @@ const sizes=['130','140','XS','S','M','L','XL','2XL','3XL'];
 const SIZE_LABEL={'130':'YM（兒童款）','140':'YL（兒童款）'};const sizeLabel=s=>SIZE_LABEL[s]||s;
 const PH='<option value="" selected disabled>— 請選擇 —</option>';
 const sizeOpts=tee=>PH+sizes.map(s=>`<option value="${s}">${sizeLabel(s)}${tee&&s==='140'?' ※12/31 前發放':''}</option>`).join('');
-const YL_NOTE='<p class="yl-note">📢 <b>短 T YL（兒童款）預購踴躍！</b>已向廠商追加訂購。<b>YL 尺寸無法在 12/20 週年活動前到貨，最晚將於 12/31 前發放</b>，到貨時會再另行通知，敬請見諒🙏🏻</p>';
+const YL_NOTE='<p class="yl-note">📢 <b>短T-YL（兒童款）預購踴躍！</b>已向廠商追加訂購。<br><b>YL 尺寸無法在 12/20 週年活動前到貨，最晚將於 12/31 前發放。</b><br>到貨時會再另行通知，<span style="white-space:nowrap">敬請見諒🙏🏻</span></p>';
 const chartBtn=t=>`<button type="button" class="chart-btn" onclick="openChart('${t}')">📏 尺寸表</button>`;
 const items=[{id:'combo',name:'12週年限定組合｜短 T＋帽 T＋無限款襪子＋逗點人款襪子',img:'img/combo-v7.jpg',combo:true},{id:'tee',name:'12週年紀念短 T（白）',img:'img/tee-v3.jpg',size:true},{id:'hoodie',name:'12週年紀念帽 T（丈青）',img:'img/hoodie-v3.jpg',size:true},{id:'sock1',name:'襪子（無限款）',img:'img/sock-infinity-v3.jpg',sock:true},{id:'sock2',name:'襪子（逗點人款）',img:'img/sock-comma-v3.jpg',sock:true},{id:'box',name:'逗點善的種子｜流體彩繪 DIY 存錢筒（附顏料）',img:'img/moneybox-v2.jpg',desc:'每天存下一點零錢，就像每天為心中的種子澆一點水。<br>透過日復一日的累積，讓夢想與信念慢慢茁壯。<br>內附多色顏料，用喜歡的色彩，親手創作專屬於自己的逗點人。'},{id:'oil',name:'逗點原木香｜台灣檜木精油（30ml）',img:'img/hinoki-oil.jpg',desc:'每一間逗點教室，都有一股熟悉的檜木香氣。<br>The Scent of COMMA，將屬於逗點的氣味融入日常，讓這份熟悉與溫暖，在生活中延續。'}];
 const SOCK_SIZES=[['兒童款','兒童款'],['成人款','成人款']];
